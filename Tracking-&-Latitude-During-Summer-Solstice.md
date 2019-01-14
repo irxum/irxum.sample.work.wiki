@@ -3,7 +3,7 @@
 
 ## Purpose
 
-Attempt to understand the relationship between latitude and tracking as during Summer Solstice 
+Attempt to understand the relationship between latitude and tracking during Summer Solstice 
 
 (Python script is located [here](https://github.com/irxum/irxum.sample.work/blob/master/latitudeEval.py).  The user specific inputs may need to be adjusted in rows 20-40)
 
